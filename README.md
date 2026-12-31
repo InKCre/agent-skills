@@ -1,11 +1,12 @@
-# InKCre Agent Skills
+# ![InKCre Agent Skills](.github/banner.svg)
 
-Working on [InKCre](https://github.com/InKCre) with a coding agent? Check the
-[asset catalog](catalog.json) for the instructions and skills each repository maintains.
-The [Codex profile installer](#common-instructions) affects all projects under your user account.
+**English** · [简体中文](README.zh-CN.md)
 
-If you want an AI assistant to use your personal notes, email and bookmarks, follow the
-[InKCre MCP connection guide](https://inkcre.dev/guide/sinks/chatgpt).
+**Working on [InKCre](https://github.com/InKCre) with a coding agent?** Find the instructions each repository maintains. The optional Codex installer affects every project under your user account.
+
+[Browse the catalog](catalog.json) · [Review the instructions](global/AGENTS.md) · [Install for Codex](#common-instructions) · [Contribute](AGENTS.md)
+
+To give an assistant access to personal notes, email and bookmarks, follow the [MCP connection guide](https://inkcre.dev/guide/sinks/chatgpt).
 
 ## Scope
 
