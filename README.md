@@ -1,7 +1,11 @@
 # InKCre Agent Skills
 
-Organization-level common instructions and reusable execution assets for
-InKCre coding Agents.
+Working on [InKCre](https://github.com/InKCre) with a coding agent? Check the
+[asset catalog](catalog.json) for the instructions and skills each repository maintains.
+The [Codex profile installer](#common-instructions) affects all projects under your user account.
+
+If you want an AI assistant to use your personal notes, email and bookmarks, follow the
+[InKCre MCP connection guide](https://inkcre.dev/guide/sinks/chatgpt).
 
 ## Scope
 
